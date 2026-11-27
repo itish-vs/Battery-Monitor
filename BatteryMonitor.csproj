@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>Assets\battery.ico</ApplicationIcon>
+    <AssemblyName>BatteryMonitor</AssemblyName>
+    <Version>2.6.0</Version>
+    <Product>Battery Monitor</Product>
+    <Authors>Itish Nigam</Authors>
+    <Company>Itish Nigam</Company>
+    <AssemblyTitle>BatteryMonitor</AssemblyTitle>
+    <Copyright>Copyright © $([System.DateTime]::Now.ToString('yyyy')) Itish Nigam</Copyright>
+    <PackageProjectUrl>https://github.com/itish-vs/BatteryMonitor</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/itish-vs/BatteryMonitor</RepositoryUrl>
+    <Description>Lightweight Windows battery monitoring and alerts.</Description>
+    <DefaultItemExcludes>$(DefaultItemExcludes);publish\**</DefaultItemExcludes>
+    <PublishTrimmed>false</PublishTrimmed>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="10.0.15" />
+    <None Update="appsettings.json;Resources\*.wav" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <EmbeddedResource Include="Assets\battery.ico" LogicalName="BatteryMonitor.battery.ico" />
+  </ItemGroup>
+</Project>
